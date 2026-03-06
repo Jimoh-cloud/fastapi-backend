@@ -5398,3 +5398,82 @@ WHERE ? = student_course.student_id AND courses.id = student_course.course_id
 2026-03-06 12:34:54,640 - watchfiles.main - DEBUG - 5 changes detected: {(<Change.deleted: 3>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\.idea\\workspace.xml~'), (<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log'), (<Change.added: 1>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\.idea\\workspace.xml~'), (<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\.idea'), (<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\.idea\\workspace.xml')}
 2026-03-06 12:34:58,048 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\.idea')}
 2026-03-06 12:35:04,456 - deepmind - INFO - Shutting down application...
+2026-03-06 22:17:27,491 - passlib.registry - DEBUG - registered 'bcrypt' handler: <class 'passlib.handlers.bcrypt.bcrypt'>
+2026-03-06 22:17:35,588 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\.idea')}
+2026-03-06 22:17:43,819 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:17:57,901 - passlib.registry - DEBUG - registered 'bcrypt' handler: <class 'passlib.handlers.bcrypt.bcrypt'>
+2026-03-06 22:17:58,708 - asyncio - DEBUG - Using selector: SelectSelector
+2026-03-06 22:17:58,749 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:18:00,378 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:18:10,800 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:18:20,060 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:18:22,628 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:18:23,328 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:18:39,280 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:18:52,690 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:18:55,688 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:19:14,973 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:19:20,260 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:19:24,397 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:19:28,896 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:19:37,671 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:19:41,563 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:19:53,460 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:20:10,337 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:20:12,180 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:20:22,778 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:20:37,857 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:20:40,476 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:20:52,911 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:21:02,352 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:21:14,698 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:21:25,453 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:21:40,509 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:21:54,144 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:22:09,929 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:22:25,464 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:22:40,307 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:22:56,048 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:23:11,471 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:23:28,915 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:23:38,063 - watchfiles.main - DEBUG - 5 changes detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log'), (<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\.idea\\workspace.xml'), (<Change.deleted: 3>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\.idea\\workspace.xml~'), (<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\.idea'), (<Change.added: 1>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\.idea\\workspace.xml~')}
+2026-03-06 22:23:42,448 - watchfiles.main - DEBUG - 1 change detected: {(<Change.added: 1>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\.idea\\workspace.xml~')}
+2026-03-06 22:23:43,219 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\.idea\\workspace.xml~')}
+2026-03-06 22:23:43,628 - watchfiles.main - DEBUG - 3 changes detected: {(<Change.deleted: 3>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\.idea\\workspace.xml~'), (<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\.idea'), (<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\.idea\\workspace.xml')}
+2026-03-06 22:23:54,963 - watchfiles.main - DEBUG - 2 changes detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\.idea'), (<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:24:44,408 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:24:58,603 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:25:11,817 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:25:26,193 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:25:46,711 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:26:05,210 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:26:25,172 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:26:40,913 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:26:50,238 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:26:59,659 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:27:03,157 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:27:08,611 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:27:17,240 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:27:34,896 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:27:44,779 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:27:48,972 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:28:04,730 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:28:17,517 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:28:35,356 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:28:43,126 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:28:53,228 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:28:55,980 - watchfiles.main - DEBUG - 1 change detected: {(<Change.added: 1>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\.idea\\workspace.xml~')}
+2026-03-06 22:28:58,952 - watchfiles.main - DEBUG - 3 changes detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\.idea'), (<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\.idea\\workspace.xml~'), (<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\.idea\\workspace.xml')}
+2026-03-06 22:28:59,917 - watchfiles.main - DEBUG - 2 changes detected: {(<Change.deleted: 3>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\.idea\\workspace.xml~'), (<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\.idea\\workspace.xml')}
+2026-03-06 22:29:05,233 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\.idea')}
+2026-03-06 22:29:12,944 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:29:27,729 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:29:37,512 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:30:04,225 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:30:17,456 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:31:05,369 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:31:15,578 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:31:32,106 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:31:49,292 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:32:02,088 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
+2026-03-06 22:32:19,697 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, 'C:\\Users\\HP\\PycharmProjects\\PythonProject\\app.log')}
